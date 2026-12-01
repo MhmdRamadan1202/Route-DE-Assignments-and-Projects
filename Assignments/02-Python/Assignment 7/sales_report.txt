@@ -1,0 +1,5 @@
+count: 4
+total: 7000.0
+mean: 1750.0
+minimum: 1000.0
+maximum: 2500.0

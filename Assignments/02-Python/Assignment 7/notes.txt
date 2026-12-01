@@ -1,0 +1,5 @@
+Python supports reusable modules.
+Files can store data between runs.
+Exceptions help handle unexpected errors.
+NumPy provides efficient numerical arrays.
+Practice makes code easier to understand.
